@@ -1,10 +1,10 @@
 region,fusion,delta_dice_full_modality (on - off),2xSD,verdict
-WT,Early,-0.0049,0.0033,meaningful
-WT,Late,-0.0049,0.0033,meaningful
-WT,Adaptive,-0.0069,0.0033,meaningful
-TC,Early,-0.0052,0.0139,inconclusive
-TC,Late,0.0012,0.0139,inconclusive
-TC,Adaptive,0.0004,0.0139,inconclusive
-ET,Early,-0.0148,0.013,meaningful
-ET,Late,-0.0151,0.013,meaningful
-ET,Adaptive,-0.0184,0.013,meaningful
+WT,Early,-0.004,0.0033,meaningful
+WT,Late,-0.0052,0.0033,meaningful
+WT,Adaptive,-0.0061,0.0033,meaningful
+TC,Early,-0.0066,0.0122,inconclusive
+TC,Late,0.001,0.0122,inconclusive
+TC,Adaptive,-0.0032,0.0122,inconclusive
+ET,Early,-0.0166,0.0119,meaningful
+ET,Late,-0.0163,0.0119,meaningful
+ET,Adaptive,-0.0149,0.0119,meaningful

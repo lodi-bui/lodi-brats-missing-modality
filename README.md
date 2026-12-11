@@ -13,7 +13,7 @@ evaluation on all 15 non-empty MRI modality subsets (Dice, HD95, cost).
 | `lodi_brats_missing_modality.ipynb` | Kaggle notebook: preprocessing, models, training, evaluation (one run per fusion × dropout × seed) |
 | `split.json` | Fixed case-level train/val/test split (258/37/74, stratified by grade, seed 2026) used by all runs |
 | `analyze_results.py` | Merges `results/` folders from several notebook versions and produces all tables, figures and LaTeX tables |
-| `results_summary/` | Aggregated tables and figures |
+| `table*.csv`, `fig*.png` | Aggregated tables and figures (mean over seeds) |
 
 ## Reproduce
 1. On Kaggle, create a notebook from `lodi_brats_missing_modality.ipynb`, add the BraTS 2020 training data (NIfTI) as input, enable a GPU (T4).
