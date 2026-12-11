@@ -1,0 +1,40 @@
+region,effect,delta_dice,pooled_SD,2xSD,sign_consistency,verdict
+WT,"Modality dropout (on - off), avg over fusions",0.2561,0.01,0.0199,0.93,meaningful
+WT,Modality dropout within Early,0.2869,0.01,0.0199,0.93,meaningful
+WT,Modality dropout within Late,0.27,0.01,0.0199,0.93,meaningful
+WT,Modality dropout within Adaptive,0.2113,0.01,0.0199,0.93,meaningful
+WT,Fusion Late - Early (without dropout),0.0191,0.01,0.0199,0.6,inconclusive
+WT,Fusion Late - Early (with dropout),0.0021,0.01,0.0199,0.67,inconclusive
+WT,Interaction (Late - Early) x dropout,-0.017,0.01,0.0199,0.6,inconclusive
+WT,Fusion Adaptive - Early (without dropout),0.0739,0.01,0.0199,0.6,inconclusive
+WT,Fusion Adaptive - Early (with dropout),-0.0017,0.01,0.0199,0.6,inconclusive
+WT,Interaction (Adaptive - Early) x dropout,-0.0756,0.01,0.0199,0.6,inconclusive
+WT,Fusion Adaptive - Late (without dropout),0.0549,0.01,0.0199,0.87,meaningful
+WT,Fusion Adaptive - Late (with dropout),-0.0038,0.01,0.0199,0.8,inconclusive
+WT,Interaction (Adaptive - Late) x dropout,-0.0586,0.01,0.0199,0.87,meaningful
+TC,"Modality dropout (on - off), avg over fusions",0.2674,0.0149,0.0298,0.93,meaningful
+TC,Modality dropout within Early,0.2705,0.0149,0.0298,0.93,meaningful
+TC,Modality dropout within Late,0.2904,0.0149,0.0298,1.0,meaningful
+TC,Modality dropout within Adaptive,0.2411,0.0149,0.0298,1.0,meaningful
+TC,Fusion Late - Early (without dropout),-0.0012,0.0149,0.0298,0.53,inconclusive
+TC,Fusion Late - Early (with dropout),0.0187,0.0149,0.0298,1.0,inconclusive
+TC,Interaction (Late - Early) x dropout,0.0199,0.0149,0.0298,0.6,inconclusive
+TC,Fusion Adaptive - Early (without dropout),0.0342,0.0149,0.0298,0.67,inconclusive
+TC,Fusion Adaptive - Early (with dropout),0.0049,0.0149,0.0298,0.8,inconclusive
+TC,Interaction (Adaptive - Early) x dropout,-0.0294,0.0149,0.0298,0.67,inconclusive
+TC,Fusion Adaptive - Late (without dropout),0.0354,0.0149,0.0298,0.73,inconclusive
+TC,Fusion Adaptive - Late (with dropout),-0.0138,0.0149,0.0298,0.93,inconclusive
+TC,Interaction (Adaptive - Late) x dropout,-0.0493,0.0149,0.0298,0.93,meaningful
+ET,"Modality dropout (on - off), avg over fusions",0.1869,0.011,0.0219,0.87,meaningful
+ET,Modality dropout within Early,0.1902,0.011,0.0219,0.93,meaningful
+ET,Modality dropout within Late,0.1978,0.011,0.0219,0.93,meaningful
+ET,Modality dropout within Adaptive,0.1727,0.011,0.0219,0.87,meaningful
+ET,Fusion Late - Early (without dropout),0.0136,0.011,0.0219,0.4,inconclusive
+ET,Fusion Late - Early (with dropout),0.0212,0.011,0.0219,0.93,inconclusive
+ET,Interaction (Late - Early) x dropout,0.0076,0.011,0.0219,0.6,inconclusive
+ET,Fusion Adaptive - Early (without dropout),0.0289,0.011,0.0219,0.47,inconclusive
+ET,Fusion Adaptive - Early (with dropout),0.0113,0.011,0.0219,0.67,inconclusive
+ET,Interaction (Adaptive - Early) x dropout,-0.0175,0.011,0.0219,0.4,inconclusive
+ET,Fusion Adaptive - Late (without dropout),0.0152,0.011,0.0219,0.67,inconclusive
+ET,Fusion Adaptive - Late (with dropout),-0.0099,0.011,0.0219,0.6,inconclusive
+ET,Interaction (Adaptive - Late) x dropout,-0.0251,0.011,0.0219,0.8,meaningful
